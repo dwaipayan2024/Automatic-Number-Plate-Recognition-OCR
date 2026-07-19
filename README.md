@@ -1,6 +1,6 @@
 # Automatic Number Plate Recognition (OCR)
 
-A Python still-image ANPR project that detects a vehicle's rectangular number plate with OpenCV and reads it with Tesseract OCR. It is based on the contour-detection flow demonstrated by [paimagham/Automatic-Number-Plate-Recognition-OCR](https://github.com/paimagham/Automatic-Number-Plate-Recognition-OCR), expanded into a reusable command-line project with documented setup and saved results.
+A Python still-image ANPR project that detects a vehicle's rectangular number plate with OpenCV and reads it with Tesseract OCR, expanded into a reusable command-line project with documented setup and saved results.
 
 ## How it works
 
