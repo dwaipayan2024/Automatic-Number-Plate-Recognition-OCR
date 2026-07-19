@@ -1,6 +1,6 @@
 # Automatic Number Plate Recognition (OCR)
 
-A Python still-image ANPR project that detects a vehicle's rectangular number plate with OpenCV and reads it with Tesseract OCR. It follows the contour-detection flow demonstrated by [paimagham/Automatic-Number-Plate-Recognition-OCR](https://github.com/paimagham/Automatic-Number-Plate-Recognition-OCR), expanded into a reusable command-line project with documented setup and saved results.
+A Python still-image ANPR project that detects a vehicle's rectangular number plate with OpenCV and reads it with Tesseract OCR. It is based on the contour-detection flow demonstrated by [paimagham/Automatic-Number-Plate-Recognition-OCR](https://github.com/paimagham/Automatic-Number-Plate-Recognition-OCR), expanded into a reusable command-line project with documented setup and saved results.
 
 ## How it works
 
@@ -12,11 +12,11 @@ A Python still-image ANPR project that detects a vehicle's rectangular number pl
 
 ## Setup
 
-Install Python 3.10+ and [Tesseract OCR](https://github.com/tesseract-ocr/tesseract). On Windows, Tesseract is commonly installed at `C:\\Program Files\\Tesseract-OCR\\tesseract.exe`.
+Install Python 3.10+ and [Tesseract OCR](https://github.com/tesseract-ocr/tesseract). On Windows, Tesseract is commonly installed at `C:\Program Files\Tesseract-OCR\tesseract.exe`.
 
 ```bash
 python -m venv .venv
-.venv\\Scripts\\activate
+.venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
@@ -26,7 +26,7 @@ The repository includes the supplied sample vehicle photos.
 
 ```bash
 python anpr.py images/car1.jpg --show
-python anpr.py images/car.jpg --tesseract-cmd "C:\\Program Files\\Tesseract-OCR\\tesseract.exe"
+python anpr.py images/car.jpg --tesseract-cmd "C:\Program Files\Tesseract-OCR\tesseract.exe"
 ```
 
 The program prints the OCR result and saves these files in `results/`:
